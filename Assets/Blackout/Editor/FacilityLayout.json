@@ -1,0 +1,554 @@
+{
+ "zones": [
+  {
+   "name": "Clock room",
+   "height": 4.6,
+   "points": [
+    {
+     "x": 0,
+     "z": 4
+    },
+    {
+     "x": 0,
+     "z": 24
+    }
+   ],
+   "rooms": [
+    {
+     "x": 0,
+     "z": 4,
+     "w": 1,
+     "d": 1
+    }
+   ],
+   "props": [
+    {
+     "model": "CheckpointDesk",
+     "x": -3.5,
+     "y": 0,
+     "z": 5,
+     "yaw": 90
+    },
+    {
+     "model": "ShiftClock",
+     "x": 0,
+     "y": 2.1,
+     "z": -1.84,
+     "yaw": 180
+    },
+    {
+     "model": "LockerBank",
+     "x": -3.7,
+     "y": 0,
+     "z": 1,
+     "yaw": 90
+    },
+    {
+     "model": "WaitingBench",
+     "x": 2,
+     "y": 0,
+     "z": 0.6,
+     "yaw": 180
+    },
+    {
+     "model": "LockerBank",
+     "x": 4.2,
+     "y": 0,
+     "z": 1.1,
+     "yaw": 180
+    },
+    {
+     "model": "TaskChair",
+     "x": -4.8,
+     "y": 0,
+     "z": 5,
+     "yaw": 90
+    },
+    {
+     "model": "InTray",
+     "x": -3.45,
+     "y": 1.22,
+     "z": 5.62,
+     "yaw": 90
+    },
+    {
+     "model": "Bollard",
+     "x": 1.5,
+     "y": 0,
+     "z": 8.5,
+     "yaw": 0
+    },
+    {
+     "model": "Bollard",
+     "x": -1.5,
+     "y": 0,
+     "z": 8.5,
+     "yaw": 0
+    },
+    {
+     "model": "ShiftFlask",
+     "x": -3.54,
+     "y": 1.22,
+     "z": 4.38,
+     "yaw": 18
+    },
+    {
+     "model": "InTray",
+     "x": -3.53,
+     "y": 1.22,
+     "z": 5.97,
+     "yaw": 90
+    }
+   ],
+   "views": [
+    {
+     "x": 0,
+     "z": 4,
+     "y": 0,
+     "tx": 0,
+     "tz": -1.84,
+     "ty": 2.5
+    },
+    {
+     "x": -1,
+     "z": 5,
+     "y": 0,
+     "tx": 0,
+     "tz": -1.84,
+     "ty": 2.5
+    },
+    {
+     "x": 1.3,
+     "z": 3.2,
+     "y": 0,
+     "tx": 0,
+     "tz": -1.84,
+     "ty": 2.5
+    }
+   ]
+  },
+  {
+   "name": "Freight bay",
+   "height": 6.5,
+   "points": [
+    {
+     "x": 0,
+     "z": 24
+    },
+    {
+     "x": 24,
+     "z": 24
+    }
+   ],
+   "rooms": [
+    {
+     "x": 0,
+     "z": 24,
+     "w": 1,
+     "d": 1
+    }
+   ],
+   "props": [
+    {
+     "model": "RollerShutter",
+     "x": 0,
+     "y": 0,
+     "z": 29.78,
+     "yaw": 0
+    },
+    {
+     "model": "WarehouseRack",
+     "x": -4.8,
+     "y": 0,
+     "z": 23,
+     "yaw": 90
+    },
+    {
+     "model": "FreightPallet",
+     "x": -2.2,
+     "y": 0,
+     "z": 27,
+     "yaw": 8
+    },
+    {
+     "model": "TransitCase",
+     "x": 2.8,
+     "y": 0,
+     "z": 27.4,
+     "yaw": -8
+    },
+    {
+     "model": "HandTruck",
+     "x": 1.9,
+     "y": 0,
+     "z": 27.1,
+     "yaw": 24
+    },
+    {
+     "model": "Bollard",
+     "x": -2,
+     "y": 0,
+     "z": 28.7,
+     "yaw": 0
+    },
+    {
+     "model": "Bollard",
+     "x": 2,
+     "y": 0,
+     "z": 28.7,
+     "yaw": 0
+    },
+    {
+     "model": "CableReel",
+     "x": 4.4,
+     "y": 0,
+     "z": 21.4,
+     "yaw": 12
+    },
+    {
+     "model": "FreightPallet",
+     "x": -3.4,
+     "y": 0,
+     "z": 20.1,
+     "yaw": 90
+    },
+    {
+     "model": "TransitCase",
+     "x": -3.1,
+     "y": 0,
+     "z": 25.6,
+     "yaw": 4
+    },
+    {
+     "model": "StrappedBattens",
+     "x": 3.9,
+     "y": 0,
+     "z": 26.8,
+     "yaw": 79
+    },
+    {
+     "model": "HandTruck",
+     "x": 4.8,
+     "y": 0,
+     "z": 27.3,
+     "yaw": 60
+    }
+   ],
+   "views": [
+    {
+     "x": 0,
+     "z": 24,
+     "y": 0,
+     "tx": 0,
+     "tz": 29.78,
+     "ty": 1.7
+    },
+    {
+     "x": -1,
+     "z": 25,
+     "y": 0,
+     "tx": 0,
+     "tz": 29.78,
+     "ty": 1.7
+    },
+    {
+     "x": 1.3,
+     "z": 23.2,
+     "y": 0,
+     "tx": 0,
+     "tz": 29.78,
+     "ty": 1.7
+    }
+   ]
+  },
+  {
+   "name": "Sample room",
+   "height": 5.1,
+   "points": [
+    {
+     "x": 24,
+     "z": 24
+    },
+    {
+     "x": 24,
+     "z": 4
+    }
+   ],
+   "rooms": [
+    {
+     "x": 24,
+     "z": 24,
+     "w": 1,
+     "d": 1
+    }
+   ],
+   "props": [
+    {
+     "model": "SpecimenColumn",
+     "x": 24,
+     "y": 0,
+     "z": 27.6,
+     "yaw": 0
+    },
+    {
+     "model": "SpecimenColumn",
+     "x": 26.3,
+     "y": 0,
+     "z": 27.4,
+     "yaw": 0
+    },
+    {
+     "model": "GlazedPartition",
+     "x": 25.2,
+     "y": 0,
+     "z": 26.1,
+     "yaw": 0
+    },
+    {
+     "model": "LabBench",
+     "x": 28.1,
+     "y": 0,
+     "z": 22.5,
+     "yaw": 270
+    },
+    {
+     "model": "Analyzer",
+     "x": 28.3,
+     "y": 0,
+     "z": 25,
+     "yaw": 270
+    },
+    {
+     "model": "SampleRack",
+     "x": 28.15,
+     "y": 1.05,
+     "z": 21.78,
+     "yaw": 90
+    },
+    {
+     "model": "SampleRack",
+     "x": 28.1,
+     "y": 1.05,
+     "z": 23.22,
+     "yaw": 85
+    },
+    {
+     "model": "ServiceCart",
+     "x": 20.9,
+     "y": 0,
+     "z": 27,
+     "yaw": 20
+    },
+    {
+     "model": "TransitCase",
+     "x": 20.2,
+     "y": 0,
+     "z": 20.4,
+     "yaw": -7
+    },
+    {
+     "model": "TaskChair",
+     "x": 26.7,
+     "y": 0,
+     "z": 23.1,
+     "yaw": 64
+    },
+    {
+     "model": "SampleCooler",
+     "x": 20.88,
+     "y": 0.86,
+     "z": 27,
+     "yaw": -18
+    },
+    {
+     "model": "SampleCooler",
+     "x": 20.3,
+     "y": 0,
+     "z": 21.45,
+     "yaw": 12
+    }
+   ],
+   "views": [
+    {
+     "x": 24,
+     "z": 24,
+     "y": 0,
+     "tx": 24,
+     "tz": 27.6,
+     "ty": 1.7
+    },
+    {
+     "x": 23,
+     "z": 25,
+     "y": 0,
+     "tx": 24,
+     "tz": 27.6,
+     "ty": 1.7
+    },
+    {
+     "x": 25.3,
+     "z": 23.2,
+     "y": 0,
+     "tx": 24,
+     "tz": 27.6,
+     "ty": 1.7
+    }
+   ]
+  },
+  {
+   "name": "Repair shop",
+   "height": 4.8,
+   "points": [
+    {
+     "x": 24,
+     "z": 4
+    },
+    {
+     "x": 0,
+     "z": 4
+    }
+   ],
+   "rooms": [
+    {
+     "x": 24,
+     "z": 4,
+     "w": 1,
+     "d": 1
+    }
+   ],
+   "props": [
+    {
+     "model": "RepairBench",
+     "x": 24,
+     "y": 0,
+     "z": -0.85,
+     "yaw": 180
+    },
+    {
+     "model": "SpannerBoard",
+     "x": 24,
+     "y": 1.05,
+     "z": -1.78,
+     "yaw": 180
+    },
+    {
+     "model": "BenchVise",
+     "x": 24.55,
+     "y": 0.995,
+     "z": -0.86,
+     "yaw": 180
+    },
+    {
+     "model": "InspectionLamp",
+     "x": 23.3,
+     "y": 0.995,
+     "z": -0.79,
+     "yaw": 160
+    },
+    {
+     "model": "ServiceCart",
+     "x": 26.5,
+     "y": 0,
+     "z": 0.25,
+     "yaw": 65
+    },
+    {
+     "model": "CableReel",
+     "x": 26.95,
+     "y": 0,
+     "z": 1.5,
+     "yaw": 18
+    },
+    {
+     "model": "CableReel",
+     "x": 27.65,
+     "y": 0,
+     "z": 1.52,
+     "yaw": -8
+    },
+    {
+     "model": "HandTruck",
+     "x": 28.2,
+     "y": 0,
+     "z": 6.6,
+     "yaw": 110
+    },
+    {
+     "model": "TransitCase",
+     "x": 28,
+     "y": 0,
+     "z": 7.85,
+     "yaw": -5
+    },
+    {
+     "model": "LockerBank",
+     "x": 28.9,
+     "y": 0,
+     "z": 3.7,
+     "yaw": 270
+    },
+    {
+     "model": "WaitingBench",
+     "x": 21.4,
+     "y": 0,
+     "z": 8.5,
+     "yaw": 0
+    },
+    {
+     "model": "FittingsBin",
+     "x": 26.48,
+     "y": 0.86,
+     "z": 0.24,
+     "yaw": 65
+    },
+    {
+     "model": "TransitCase",
+     "x": 20.55,
+     "y": 0,
+     "z": 0.65,
+     "yaw": 7
+    },
+    {
+     "model": "OpenedRelay",
+     "x": 24.05,
+     "y": 0.995,
+     "z": -0.76,
+     "yaw": 10
+    },
+    {
+     "model": "RelayContact",
+     "x": 24.55,
+     "y": 1.177,
+     "z": -0.875,
+     "yaw": 0
+    }
+   ],
+   "views": [
+    {
+     "x": 24,
+     "z": 4,
+     "y": 0,
+     "tx": 24,
+     "tz": -1.78,
+     "ty": 1.7
+    },
+    {
+     "x": 23,
+     "z": 5,
+     "y": 0,
+     "tx": 24,
+     "tz": -1.78,
+     "ty": 1.7
+    },
+    {
+     "x": 25.3,
+     "z": 3.2,
+     "y": 0,
+     "tx": 24,
+     "tz": -1.78,
+     "ty": 1.7
+    }
+   ]
+  }
+ ]
+}

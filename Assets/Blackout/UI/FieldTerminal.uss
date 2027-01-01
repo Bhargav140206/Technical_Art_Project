@@ -1,0 +1,22 @@
+#overlay { position:absolute; left:0; top:0; right:0; bottom:0; background-color:rgba(8,15,16,.78); align-items:center; justify-content:center; color:rgb(225,230,218); }
+#terminal { width:460px; max-width:94%; max-height:95%; background-color:rgb(31,43,43); border-top-width:4px; border-top-color:rgb(221,165,76); padding:25px 34px 26px 34px; }
+.mast, .row, .tabs { flex-direction:row; align-items:center; justify-content:space-between; }
+.mast { border-bottom-width:1px; border-bottom-color:rgb(89,104,97); padding-bottom:13px; }
+.wordmark { -unity-font-style:bold; letter-spacing:3px; font-size:17px; color:rgb(228,180,106); }
+.micro { font-size:10px; letter-spacing:1.5px; color:rgb(161,183,174); }
+.heading { font-size:40px; -unity-font-style:bold; margin-top:15px; margin-bottom:12px; }
+Button { margin:3px 0; padding:8px 13px; min-height:34px; border-radius:2px; background-color:rgb(51,67,65); border-width:1px; border-color:rgb(72,89,83); color:rgb(231,234,219); -unity-text-align:middle-left; font-size:15px; }
+Button:hover, Button:focus { background-color:rgb(71,89,83); border-color:rgb(223,176,103); }
+Button.primary, Button.selected { color:rgb(29,40,38); background-color:rgb(221,169,88); }
+Button.primary:hover, Button.selected:hover { background-color:rgb(238,191,121); }
+.tabs { margin-bottom:12px; }
+.tabs Button { flex-grow:1; margin-right:3px; -unity-text-align:middle-center; }
+.row { margin-top:2px; min-height:28px; }
+.row Label, Toggle { font-size:15px; }
+.value { color:rgb(226,185,116); }
+.key { width:125px; min-height:25px; padding:3px 9px; -unity-text-align:middle-center; }
+.secondary { font-size:13px; min-height:29px; margin-top:10px; }
+.feedback { white-space:normal; font-size:12px; color:rgb(230,183,107); }
+Slider, SliderInt { height:23px; margin-top:5px; }
+Toggle { margin-top:9px; }
+#settings, #scroll { flex-shrink:1; }

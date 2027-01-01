@@ -1,0 +1,33 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+  <Style src="FieldTerminal.uss" />
+  <ui:VisualElement name="overlay">
+    <ui:VisualElement name="terminal">
+      <ui:VisualElement class="mast"><ui:Label text="BLACKOUT" class="wordmark"/><ui:Label text="FACILITY OPERATIONS" class="micro"/></ui:VisualElement>
+      <ui:Label name="heading" text="Paused" class="heading"/>
+      <ui:VisualElement name="home">
+        <ui:Button name="resume" text="Resume" class="primary"/><ui:Button name="settingsButton" text="Settings"/>
+      </ui:VisualElement>
+      <ui:VisualElement name="settings">
+        <ui:VisualElement class="tabs"><ui:Button name="displayTab" text="Display"/><ui:Button name="controlsTab" text="Controls"/></ui:VisualElement>
+        <ui:ScrollView name="scroll">
+          <ui:VisualElement name="display">
+            <ui:VisualElement class="row"><ui:Label text="Brightness"/><ui:Label name="brightnessValue" class="value"/></ui:VisualElement>
+            <ui:SliderInt name="brightness" low-value="10" high-value="50" value="30"/>
+            <ui:VisualElement class="row"><ui:Label text="50%" class="micro"/><ui:Label text="250%" class="micro"/></ui:VisualElement>
+            <ui:Button name="displayReset" text="Reset display defaults" class="secondary"/>
+          </ui:VisualElement>
+          <ui:VisualElement name="controls">
+            <ui:VisualElement name="bindings"/>
+            <ui:Label name="message" class="feedback"/>
+            <ui:VisualElement name="conflict" class="tabs"><ui:Button name="swap" text="Swap"/><ui:Button name="replace" text="Replace"/><ui:Button name="cancel" text="Cancel"/></ui:VisualElement>
+            <ui:VisualElement class="row"><ui:Label text="Mouse sensitivity"/><ui:Label name="mouseValue" class="value"/></ui:VisualElement>
+            <ui:Slider name="sensitivity" low-value="0.2" high-value="3" value="1"/>
+            <ui:Toggle name="invert" label="Invert vertical look"/>
+            <ui:Button name="controlsReset" text="Reset controls" class="secondary"/>
+          </ui:VisualElement>
+        </ui:ScrollView>
+        <ui:Button name="back" text="Back" class="secondary"/>
+      </ui:VisualElement>
+    </ui:VisualElement>
+  </ui:VisualElement>
+</ui:UXML>
